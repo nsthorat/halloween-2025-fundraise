@@ -1,0 +1,13 @@
+{
+  "name": "halloween-2025-fundraise",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "./dev.sh",
+    "frontend": "cd frontend && bun run dev",
+    "backend": "cd backend && bun run dev"
+  },
+  "dependencies": {
+    "framer-motion": "^12.23.24"
+  }
+}

@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+bun.lockb
+
+# Venmo tokens (sensitive data)
+backend/venmo-tokens.json
+
+# Environment files (sensitive)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Playwright
+.playwright-mcp/
+
+# Misc
+.DS_Store
+*.log
